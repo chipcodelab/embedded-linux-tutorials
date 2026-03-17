@@ -1,0 +1,6 @@
+# doc source files
+*.odp
+*.odp#
+
+# pdf files
+*.pdf
